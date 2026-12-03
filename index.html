@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rennes Ciné Info – toutes les séances à Rennes</title>
+  <meta name="description" content="Le programme complet des séances de cinéma à Rennes : Pathé Rennes et Arvor.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1 class="logo">Rennes <span>Ciné</span> Info</h1>
+      <p class="tagline">Toutes les séances de Rennes, au même endroit.</p>
+    </div>
+  </header>
+
+  <div id="demo-banner" class="banner" hidden>
+    ⚠️ Données de démonstration : les séances affichées sont fictives.
+  </div>
+
+  <main class="wrap">
+    <nav id="jours" class="jours" aria-label="Choix du jour"></nav>
+
+    <section class="filtres" aria-label="Filtres">
+      <input id="recherche" type="search" placeholder="Rechercher un film ou un·e réalisateur·ice…" autocomplete="off">
+
+      <div class="groupe" role="group" aria-label="Cinéma">
+        <button class="chip actif" data-cinema="tous">Tous</button>
+        <span id="chips-cinemas"></span>
+      </div>
+
+      <div class="groupe" role="group" aria-label="Version">
+        <button class="chip actif" data-version="toutes">VF + VO</button>
+        <button class="chip" data-version="VO">VO uniquement</button>
+        <button class="chip" data-version="VF">VF uniquement</button>
+      </div>
+
+      <label class="switch">
+        <input id="masquer-passees" type="checkbox" checked>
+        Masquer les séances passées
+      </label>
+    </section>
+
+    <p id="resume" class="resume"></p>
+    <section id="films" class="films"></section>
+  </main>
+
+  <footer class="bas">
+    <div class="wrap">
+      <p id="maj"></p>
+      <p>Projet perso, non affilié aux cinémas. Vérifiez toujours les horaires sur le site du cinéma.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

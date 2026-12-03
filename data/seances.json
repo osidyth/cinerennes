@@ -1,0 +1,1197 @@
+{
+ "demo": true,
+ "mise_a_jour": "2026-12-03T14:06",
+ "cinemas": [
+  {
+   "id": "pathe",
+   "nom": "Pathé Rennes"
+  },
+  {
+   "id": "arvor",
+   "nom": "Arvor"
+  }
+ ],
+ "films": [
+  {
+   "id": "film-0",
+   "titre": "In the Mood for Love",
+   "titre_original": "Fa yeung nin wa",
+   "realisateur": "Wong Kar-wai",
+   "annee": 2000,
+   "duree": 98,
+   "genres": [
+    "Drame",
+    "Romance"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "21:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "20:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "21:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "20:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "11:00",
+     "version": "VOST"
+    }
+   ]
+  },
+  {
+   "id": "film-1",
+   "titre": "Paris, Texas",
+   "titre_original": "Paris, Texas",
+   "realisateur": "Wim Wenders",
+   "annee": 1984,
+   "duree": 145,
+   "genres": [
+    "Drame"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "18:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "20:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "21:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "18:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "20:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "21:30",
+     "version": "VOST"
+    }
+   ]
+  },
+  {
+   "id": "film-2",
+   "titre": "Le Voyage de Chihiro",
+   "titre_original": "Sen to Chihiro no kamikakushi",
+   "realisateur": "Hayao Miyazaki",
+   "annee": 2001,
+   "duree": 125,
+   "genres": [
+    "Animation"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "22:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "13:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "21:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "20:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "22:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "13:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "18:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "20:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "21:40",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "10:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "19:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "21:40",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "20:15",
+     "version": "VOST"
+    }
+   ]
+  },
+  {
+   "id": "film-3",
+   "titre": "Portrait de la jeune fille en feu",
+   "titre_original": "",
+   "realisateur": "Céline Sciamma",
+   "annee": 2019,
+   "duree": 122,
+   "genres": [
+    "Drame"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "20:15",
+     "version": "VF"
+    }
+   ]
+  },
+  {
+   "id": "film-4",
+   "titre": "Parasite",
+   "titre_original": "Gisaengchung",
+   "realisateur": "Bong Joon-ho",
+   "annee": 2019,
+   "duree": 132,
+   "genres": [
+    "Thriller"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "18:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "21:40",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "19:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "20:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "21:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "21:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "13:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "21:40",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "22:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "20:00",
+     "version": "VOST"
+    }
+   ]
+  },
+  {
+   "id": "film-5",
+   "titre": "Interstellar",
+   "titre_original": "Interstellar",
+   "realisateur": "Christopher Nolan",
+   "annee": 2014,
+   "duree": 169,
+   "genres": [
+    "Science-fiction"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "22:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "10:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "19:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "21:40",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "10:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "13:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "14:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "13:30",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "20:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "14:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "19:15",
+     "version": "VOST"
+    }
+   ]
+  },
+  {
+   "id": "film-6",
+   "titre": "Les Ombres du Thabor",
+   "titre_original": "",
+   "realisateur": "Film fictif",
+   "annee": 2026,
+   "duree": 104,
+   "genres": [
+    "Comédie dramatique"
+   ],
+   "affiche": null,
+   "nouveaute": true,
+   "seances": [
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "13:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "13:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "22:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "13:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "21:40",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "10:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "22:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "13:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "22:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "19:15",
+     "version": "VF"
+    }
+   ]
+  },
+  {
+   "id": "film-7",
+   "titre": "Marée basse",
+   "titre_original": "Low Tide",
+   "realisateur": "Film fictif",
+   "annee": 2026,
+   "duree": 111,
+   "genres": [
+    "Thriller"
+   ],
+   "affiche": null,
+   "nouveaute": true,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "11:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "20:00",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-03",
+     "heure": "21:40",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "14:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "17:20",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-04",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "10:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "15:50",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-05",
+     "heure": "19:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-06",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "13:45",
+     "version": "VOST"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-07",
+     "heure": "14:15",
+     "version": "VOST"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "16:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-08",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "18:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "17:20",
+     "version": "VF"
+    },
+    {
+     "cinema": "pathe",
+     "date": "2026-12-09",
+     "heure": "19:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "21:30",
+     "version": "VF"
+    }
+   ]
+  },
+  {
+   "id": "film-8",
+   "titre": "Le Dernier Métro",
+   "titre_original": "",
+   "realisateur": "François Truffaut",
+   "annee": 1980,
+   "duree": 131,
+   "genres": [
+    "Drame",
+    "Classique"
+   ],
+   "affiche": null,
+   "nouveaute": false,
+   "seances": [
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-03",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-04",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-05",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-06",
+     "heure": "20:15",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-07",
+     "heure": "11:00",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "15:50",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-08",
+     "heure": "21:30",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "13:45",
+     "version": "VF"
+    },
+    {
+     "cinema": "arvor",
+     "date": "2026-12-09",
+     "heure": "20:15",
+     "version": "VF"
+    }
+   ]
+  }
+ ]
+}

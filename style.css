@@ -1,0 +1,115 @@
+:root {
+  --fond: #111214;
+  --carte: #1b1d21;
+  --bord: #2b2e34;
+  --texte: #eceae6;
+  --doux: #9a9893;
+  --accent: #e8b04a;
+  --vo: #6fb3e0;
+  --vf: #c58fd6;
+  --rayon: 10px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45;
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+/* En-tête */
+.top { border-bottom: 1px solid var(--bord); padding: 28px 0 18px; }
+.logo { margin: 0; font-size: 1.9rem; letter-spacing: -0.02em; }
+.logo span { color: var(--accent); }
+.tagline { margin: 4px 0 0; color: var(--doux); }
+
+.banner {
+  background: #3a2f17; color: #f3d9a4; text-align: center;
+  padding: 8px 12px; font-size: 0.9rem;
+}
+
+/* Jours */
+.jours {
+  display: flex; gap: 8px; overflow-x: auto; padding: 20px 0 8px;
+  scrollbar-width: thin;
+}
+.jour {
+  flex: 0 0 auto; background: var(--carte); color: var(--texte);
+  border: 1px solid var(--bord); border-radius: var(--rayon);
+  padding: 8px 14px; cursor: pointer; text-align: center; font: inherit;
+  min-width: 76px;
+}
+.jour small { display: block; color: var(--doux); font-size: 0.75rem; }
+.jour.actif { background: var(--accent); color: #1a1405; border-color: var(--accent); }
+.jour.actif small { color: #3d2f0c; }
+
+/* Filtres */
+.filtres {
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center;
+  padding: 12px 0 4px;
+}
+#recherche {
+  flex: 1 1 100%; background: var(--carte); color: var(--texte);
+  border: 1px solid var(--bord); border-radius: var(--rayon);
+  padding: 10px 12px; font: inherit;
+}
+#recherche:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.groupe { display: flex; flex-wrap: wrap; gap: 6px; }
+#chips-cinemas { display: contents; }
+.chip {
+  background: transparent; color: var(--texte); border: 1px solid var(--bord);
+  border-radius: 999px; padding: 5px 12px; cursor: pointer; font: inherit; font-size: 0.9rem;
+}
+.chip:hover { border-color: var(--doux); }
+.chip.actif { background: var(--texte); color: var(--fond); border-color: var(--texte); }
+.switch { color: var(--doux); font-size: 0.9rem; display: flex; gap: 6px; align-items: center; cursor: pointer; }
+
+.resume { color: var(--doux); font-size: 0.9rem; margin: 14px 0; }
+
+/* Films */
+.films { display: grid; gap: 14px; padding-bottom: 40px; }
+.film {
+  display: grid; grid-template-columns: 92px 1fr; gap: 16px;
+  background: var(--carte); border: 1px solid var(--bord);
+  border-radius: var(--rayon); padding: 14px;
+}
+.affiche {
+  width: 92px; aspect-ratio: 2 / 3; border-radius: 6px; object-fit: cover;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 1.4rem; color: rgba(255,255,255,0.85);
+}
+.film h2 { margin: 0; font-size: 1.15rem; }
+.vo-titre { color: var(--doux); font-style: italic; font-size: 0.9rem; }
+.meta { color: var(--doux); font-size: 0.88rem; margin: 2px 0 10px; }
+.tag {
+  display: inline-block; font-size: 0.72rem; padding: 1px 7px; border-radius: 4px;
+  background: #2a2417; color: var(--accent); margin-left: 6px; vertical-align: middle;
+}
+
+.salle { margin-top: 8px; }
+.salle-nom { font-size: 0.85rem; color: var(--doux); margin-bottom: 4px; }
+.horaires { display: flex; flex-wrap: wrap; gap: 6px; }
+.horaire {
+  border: 1px solid var(--bord); border-radius: 6px; padding: 3px 8px;
+  font-variant-numeric: tabular-nums; font-size: 0.95rem;
+}
+.horaire .v { font-size: 0.7rem; margin-left: 4px; font-weight: 600; }
+.horaire .v.VO { color: var(--vo); }
+.horaire .v.VF { color: var(--vf); }
+.horaire.passee { opacity: 0.35; text-decoration: line-through; }
+
+.vide { text-align: center; color: var(--doux); padding: 40px 0; }
+
+.bas { border-top: 1px solid var(--bord); color: var(--doux); font-size: 0.8rem; padding: 14px 0 24px; }
+.bas p { margin: 4px 0; }
+
+@media (max-width: 520px) {
+  .film { grid-template-columns: 64px 1fr; gap: 12px; }
+  .affiche { width: 64px; font-size: 1rem; }
+  .logo { font-size: 1.5rem; }
+}
